@@ -1,0 +1,8 @@
+train: mydatasets/Garbage_classification_annotation/images/train
+#val: images/train2017  # val images (relative to 'path') 128 images
+test:  mydatasets/Garbage_classification_annotation/images/val
+val: mydatasets/Garbage_classification_annotation/images/val
+# Classes
+nc: 6  # number of classes
+names: ['glass', "metal", "paper", "plastic", "trash", "cardboard"]  # class names
+

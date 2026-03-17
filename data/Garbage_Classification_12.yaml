@@ -1,0 +1,9 @@
+train: mydatasets/Garbage_Classification_12classes_annotation/images/train
+#val: images/train2017  # val images (relative to 'path') 128 images
+test:  mydatasets/Garbage_Classification_12classes_annotation/images/train
+val: mydatasets/Garbage_Classification_12classes_annotation/images/train
+# Classes
+nc: 12  # number of classes
+names: ["battery", "biological", "brown-glass", "cardboard", "clothes",
+               "green-glass", "metal", "paper", "plastic", "shoes", "trash", "white-glass"]  # class names
+
