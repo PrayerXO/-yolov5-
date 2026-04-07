@@ -1,0 +1,37 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">YOLOv5 Garbage Classification Banner</title>
+  <desc id="desc">A banner for a YOLOv5 and PyQt6 based garbage classification project.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#052E16"/>
+      <stop offset="0.55" stop-color="#166534"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="rgba(255,255,255,0.16)"/>
+      <stop offset="1" stop-color="rgba(255,255,255,0.05)"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1088" cy="72" r="132" fill="#34D399" opacity="0.16"/>
+  <circle cx="1185" cy="190" r="96" fill="#A7F3D0" opacity="0.10"/>
+
+  <rect x="74" y="68" width="156" height="156" rx="28" fill="url(#card)" stroke="rgba(255,255,255,0.15)"/>
+  <path d="M150 105C168 105 183 120 183 138V160C183 178 168 193 150 193H134L112 215V193H104C86 193 71 178 71 160V138C71 120 86 105 104 105H150Z" fill="#86EFAC"/>
+  <path d="M102 132L117 123L132 132L126 149H108L102 132Z" fill="#14532D"/>
+  <path d="M140 148C152 137 163 136 173 145C164 155 154 159 142 157L140 148Z" fill="#14532D"/>
+  <path d="M117 158C126 165 129 175 126 188C114 183 107 175 106 162L117 158Z" fill="#14532D"/>
+
+  <text x="270" y="120" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">YOLOv5 Garbage Classification</text>
+  <text x="270" y="164" fill="#D1FAE5" font-family="Segoe UI, Arial, sans-serif" font-size="22">YOLOv5 + PyQt6 + Real-Time Waste Detection</text>
+  <text x="270" y="208" fill="#ECFDF5" font-family="Segoe UI, Arial, sans-serif" font-size="20">Image, video, and live-stream garbage classification with visual analysis.</text>
+
+  <rect x="270" y="236" width="160" height="36" rx="18" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.15)"/>
+  <rect x="446" y="236" width="152" height="36" rx="18" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.15)"/>
+  <rect x="614" y="236" width="198" height="36" rx="18" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.15)"/>
+
+  <text x="295" y="259" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="16">12 Classes</text>
+  <text x="472" y="259" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="16">PyQt6 GUI</text>
+  <text x="637" y="259" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="16">Environmental Analysis</text>
+</svg>

@@ -214,6 +214,11 @@ Temporary Items
 .pg  # TensorFlow Frozen Graphs
 .avi # videos
 
+# Project outputs
+output/
+output_videos/*.txt
+-yolov5-/
+
 # Sensitive or high-churn files:
 .idea/**/dataSources/
 .idea/**/dataSources.ids

@@ -1518,7 +1518,13 @@ class YOLOv5App(QWidget):
             self.display_image(self.current_frame)
 
     def init_variables(self):
-        self.model = torch.hub.load('ultralytics/yolov5', 'custom', path='runs/train/exp10/weights/best.pt')
+        model_path = os.environ.get("GARBAGE_MODEL_PATH", "runs/train/exp10/weights/best.pt")
+        if not os.path.exists(model_path):
+            raise FileNotFoundError(
+                f"Model weights not found: {model_path}. "
+                "Set GARBAGE_MODEL_PATH or place best.pt at runs/train/exp10/weights/best.pt."
+            )
+        self.model = torch.hub.load('ultralytics/yolov5', 'custom', path=model_path)
         self.model.conf = 0.40  # 初始置信度
         self.cap = None
         self.timer = QTimer()
